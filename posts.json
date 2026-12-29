@@ -1,5 +1,11 @@
 [
     {
+        "slug": "intranet-fileshare-setup",
+        "title": "内网文件共享：FTP 搭建 + 网页目录",
+        "date": "2026-12-29",
+        "summary": "Windows + IIS 搭内网匿名 FTP、Python 单文件做文件共享网页的可复用手册：serve.py 源码、启动/关闭脚本、IIS 配置与换机替换清单全在 intranet-tools/ 目录。"
+    },
+    {
         "slug": "improvised-speaking-reference",
         "title": "即兴回答训练参考库",
         "date": "2026-09-14",
